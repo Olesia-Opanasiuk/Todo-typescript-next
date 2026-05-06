@@ -1,0 +1,41 @@
+.wrapper {
+    background-color: #f3f4f6;
+    padding: 24px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 500px;
+}
+
+.addTask {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.input {
+    flex: 1;
+    padding: 12px 14px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+}
+
+.addButton {
+    background-color: #22c55e;
+    color: white;
+    border: none;
+    padding: 0 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.addButton:hover {
+    background-color: #16a34a;
+}
+
+.list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
